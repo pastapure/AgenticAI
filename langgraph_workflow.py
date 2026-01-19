@@ -66,7 +66,7 @@ class AgentState(TypedDict):
 
 # Initialize LLM
 llm = ChatGroq(
-    api_key = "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",
+    api_key = "key",
     model="openai/gpt-oss-120b",
     temperature=0,
     max_tokens=None,

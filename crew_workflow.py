@@ -40,7 +40,7 @@ crew_tools = [get_weather, get_calculate, file_read_tool]
 
 # --- LLM Setup (Same as workflow.py) ---
 llm = ChatGroq(
-    api_key = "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",
+    api_key = "key",
     model="openai/gpt-oss-120b",
     temperature=0,
     max_tokens=None,

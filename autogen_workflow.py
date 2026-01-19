@@ -53,7 +53,7 @@ llm_config = {
     "config_list": [
         {
             "model": "openai/gpt-oss-120b",
-            "api_key": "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",
+            "api_key": "key",
             "base_url": "https://api.groq.com/openai/v1",
             "price": [0, 0] # Explicitly set price to 0 to avoid warnings
         }
